@@ -1,8 +1,8 @@
-**三角洲行动小助手**
+## 三角洲行动小助手
 
 一个使用 HTML、CSS 和 JavaScript 编写的静态展示页，包含游戏介绍、干员分工、武器装备和新手攻略。页面内置一个离线助手，用于查看四条预设攻略。
 
-![Uploading d2a12d61cb54572b0d6f721c72e513ea.png…]()
+<img width="3420" height="1744" alt="三角洲小助手截图" src="https://github.com/user-attachments/assets/56186267-10da-4270-ab19-ba2760f73218" />
 
 ## 本地打开
 
